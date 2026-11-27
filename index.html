@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f8f1ed">
+<title>Swaliha & Anvar Muhammed — Wedding Invitation</title>
+<style>
+:root{--ink:#493b3b;--rose:#a45f68;--soft:#f8f1ed;--cream:#fffaf6;--sage:#788477;--gold:#b69a72}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--soft);color:var(--ink);font-family:Georgia,"Times New Roman",serif}
+a{color:inherit}.hero{min-height:100svh;display:grid;place-items:center;text-align:center;padding:40px 20px;position:relative;overflow:hidden;background:radial-gradient(ellipse at 50% 40%,#fffaf6 0,#f8f1ed 62%,#f0e4df 100%)}
+.hero:before,.hero:after{content:"✿";position:absolute;color:#c88f91;opacity:.35;font-size:clamp(100px,22vw,240px);pointer-events:none}.hero:before{left:-35px;top:8%;transform:rotate(-25deg)}.hero:after{right:-35px;bottom:5%;transform:rotate(25deg)}
+.frame{border:1px solid #c7a99c;padding:clamp(28px,6vw,64px);max-width:760px;width:100%;position:relative;background:#fffaf6cc;box-shadow:0 18px 55px #72514b12}
+.kicker{letter-spacing:.25em;text-transform:uppercase;color:var(--rose);font:12px Arial,sans-serif}.names{font-size:clamp(42px,9vw,82px);font-weight:normal;line-height:1.06;margin:25px 0 12px;color:#76545a}.amp{font-style:italic;color:var(--gold);font-size:.7em}.intro{font-size:18px;line-height:1.7;max-width:540px;margin:20px auto}.date{font:14px Arial,sans-serif;letter-spacing:.18em;color:var(--rose);margin-top:26px}.ornament{font-size:27px;color:var(--gold);margin:12px}
+nav{position:sticky;top:0;z-index:5;background:#fffaf6ed;backdrop-filter:blur(10px);border-bottom:1px solid #eadbd5;display:flex;justify-content:center;gap:clamp(12px,3vw,30px);padding:13px 10px;font:12px Arial,sans-serif;letter-spacing:.07em}nav a{text-decoration:none}
+section{padding:72px 20px;max-width:1000px;margin:auto;text-align:center}.eyebrow{font:11px Arial,sans-serif;letter-spacing:.22em;text-transform:uppercase;color:var(--rose)}h2{font-size:clamp(30px,5vw,46px);font-weight:normal;color:#76545a;margin:12px 0 18px}.copy{font-size:17px;line-height:1.8;max-width:680px;margin:0 auto}.panel{background:var(--cream);border:1px solid #eadbd5;padding:30px;margin:25px auto;max-width:700px}.countdown{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin-top:25px}.timebox{min-width:85px;background:#f3e8e3;padding:15px 10px}.timebox strong{display:block;font-size:30px;font-weight:normal;color:#8e5962}.timebox span{font:10px Arial,sans-serif;letter-spacing:.13em;text-transform:uppercase}
+.details{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;margin-top:28px}.detail{background:var(--cream);border:1px solid #eadbd5;padding:25px}.detail h3{font-weight:normal;color:var(--rose);font-size:22px;margin:5px}.detail p{font:14px/1.7 Arial,sans-serif}
+.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:14px;margin-top:28px}.photo{aspect-ratio:4/5;background:linear-gradient(145deg,#f2e2df,#e7d9d0);border:1px solid #dfc9c0;display:grid;place-items:center;overflow:hidden;color:#8e6c6d;font:13px Arial,sans-serif}.photo img{width:100%;height:100%;object-fit:cover}.upload{margin-top:18px;font:13px Arial,sans-serif}.upload input{max-width:100%}
+.event{display:flex;justify-content:space-between;gap:15px;text-align:left;padding:17px 0;border-bottom:1px solid #eadbd5;font:15px Arial,sans-serif}.event span:last-child{color:var(--rose)}
+.button{display:inline-block;border:1px solid var(--rose);padding:13px 22px;margin:10px 5px;text-decoration:none;background:transparent;color:var(--rose);font:12px Arial,sans-serif;letter-spacing:.08em;cursor:pointer}.button.primary{background:var(--rose);color:white}
+footer{text-align:center;padding:45px 20px;background:#efe2dd;color:#76545a}.small{font:12px Arial,sans-serif;line-height:1.7}
+@media(max-width:480px){nav{gap:12px;font-size:10px}section{padding:55px 17px}.frame{padding:28px 18px}.event{font-size:13px}}
+</style>
+</head>
+<body>
+<header class="hero" id="home">
+ <div class="frame">
+  <div class="kicker">Together with our families</div>
+  <div class="ornament">❀</div>
+  <div class="names">Swaliha<br><span class="amp">&</span><br>Anvar Muhammed</div>
+  <p class="intro">With joyful hearts, we invite you to celebrate the beginning of our forever.</p>
+  <div class="kicker">Request the pleasure of your company</div>
+  <div class="date">MONDAY · 21 DECEMBER 2026</div>
+  <div class="ornament">✧ ❀ ✧</div>
+  <a class="button primary" href="#details">Wedding details</a>
+ </div>
+</header>
+<nav aria-label="Main navigation">
+ <a href="#story">INVITATION</a><a href="#details">DETAILS</a><a href="#gallery">GALLERY</a><a href="#schedule">SCHEDULE</a>
+</nav>
+<section id="story">
+ <div class="eyebrow">A day to remember</div><h2>You're warmly invited</h2>
+ <p class="copy">A beautiful new chapter begins. Your presence and blessings will make our special day even more meaningful. We look forward to celebrating with you.</p>
+ <div class="countdown" aria-label="Countdown to wedding">
+  <div class="timebox"><strong id="days">—</strong><span>Days</span></div>
+  <div class="timebox"><strong id="hours">—</strong><span>Hours</span></div>
+  <div class="timebox"><strong id="minutes">—</strong><span>Minutes</span></div>
+  <div class="timebox"><strong id="seconds">—</strong><span>Seconds</span></div>
+ </div>
+ <p class="small" id="countdown-note">Counting down to 21 December 2026</p>
+</section>
+<section id="details">
+ <div class="eyebrow">Save the date</div><h2>Wedding details</h2>
+ <div class="details">
+  <div class="detail"><h3>The Wedding</h3><p>Monday, 21 December 2026<br>Time to be announced</p></div>
+  <div class="detail"><h3>Venue</h3><p>Crystal Convention Centre<br>Attingal, Nagaroor</p><a class="button" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Crystal+Convention+Centre+Attingal+Nagaroor+Kerala">Open Google Maps</a></div>
+ </div>
+</section>
+<section id="gallery">
+ <div class="eyebrow">Moments of joy</div><h2>Photo gallery</h2>
+ <p class="copy">A few favourite memories. Add your own photos before publishing.</p>
+ <div class="gallery" id="gallery-grid">
+  <div class="photo">Photo 1</div><div class="photo">Photo 2</div><div class="photo">Photo 3</div>
+ </div>
+ <div class="upload"><label for="photos">Preview your photos on this device: </label><input id="photos" type="file" accept="image/*" multiple></div>
+ <p class="small">To show photos to every guest, add image files to the website before publishing. The preview uploader above is only local.</p>
+</section>
+<section id="schedule">
+ <div class="eyebrow">Celebrate with us</div><h2>Wedding schedule</h2>
+ <div class="panel">
+  <div class="event"><span>Wedding celebration</span><span>Time to be announced</span></div>
+  <p class="small">Additional event timings will be updated soon.</p>
+ </div>
+</section>
+<section id="share">
+ <div class="eyebrow">Please join us</div><h2>Share the joy</h2>
+ <p class="copy">We would be delighted to celebrate this special day with you.</p>
+ <button class="button primary" id="share-btn">Share invitation</button>
+ <button class="button" id="copy-btn">Copy website link</button>
+ <p class="small" id="share-status" aria-live="polite"></p>
+</section>
+<footer>
+ <div class="ornament">❀</div>
+ <div style="font-size:27px">Swaliha & Anvar Muhammed</div>
+ <p class="small">21 December 2026 · With love and gratitude</p>
+</footer>
+<script>
+const weddingDate = new Date("2026-12-21T00:00:00+05:30");
+function updateCountdown(){
+ const diff = weddingDate.getTime() - Date.now();
+ if(diff <= 0){["days","hours","minutes","seconds"].forEach(id=>document.getElementById(id).textContent="0");document.getElementById("countdown-note").textContent="The wedding day is here. Best wishes!";return;}
+ const values={days:Math.floor(diff/86400000),hours:Math.floor(diff%86400000/3600000),minutes:Math.floor(diff%3600000/60000),seconds:Math.floor(diff%60000/1000)};
+ Object.entries(values).forEach(([id,v])=>document.getElementById(id).textContent=String(v).padStart(2,"0"));
+}
+updateCountdown();setInterval(updateCountdown,1000);
+document.getElementById("photos").addEventListener("change",e=>{
+ const grid=document.getElementById("gallery-grid");grid.innerHTML="";
+ [...e.target.files].slice(0,12).forEach(file=>{const box=document.createElement("div");box.className="photo";const img=document.createElement("img");img.alt="Wedding gallery photo";img.src=URL.createObjectURL(file);box.appendChild(img);grid.appendChild(box);});
+});
+const status=document.getElementById("share-status");
+document.getElementById("share-btn").addEventListener("click",async()=>{
+ const data={title:"Swaliha & Anvar Muhammed — Wedding Invitation",text:"You're warmly invited to celebrate with Swaliha & Anvar Muhammed on 21 December 2026.",url:location.href};
+ try{if(navigator.share) await navigator.share(data);else{await navigator.clipboard.writeText(data.text+" "+data.url);status.textContent="Invitation link copied. You can paste it into WhatsApp.";}}catch(err){if(err.name!=="AbortError")status.textContent="Please use Copy website link to share your invitation.";}
+});
+document.getElementById("copy-btn").addEventListener("click",async()=>{
+ try{await navigator.clipboard.writeText(location.href);status.textContent="Website link copied. Paste it into WhatsApp.";}
+ catch(e){status.textContent="Copy the website address from your browser and share it on WhatsApp.";}
+});
+</script>
+</body>
+</html>
